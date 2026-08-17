@@ -1,0 +1,27 @@
+{
+  "files": {
+    "FIGURE_CAPTIONS.md": "0aceaf3cfdc0147a0749416cfbcc6523da5ce25adf9294bcf15a489f6c054415",
+    "README.md": "02f58ca4936a283cda1c783c38c9c28f55ad5f4e5635afaa22d78531ef4963cc",
+    "RESULTS_PACKAGE.md": "c6c09fd15f5fdf19b89af7c7734b3e3ffa833d1652536fa44eeb3bfa663a8286",
+    "data/figure2_pair_selectivity.csv": "aa2996ee7e6a9542c087f319be52c98f3cdf5b57fff4624559503f9f15d31c5d",
+    "data/figure3_causal_decomposition.csv": "831ff30e9025657506a371f56851f05c8468f7a8b9a2d1acd784c068c4a88144",
+    "figures/figure1_pipeline.png": "9c5de399eef0c1a664feee1b559e9248bee850eb7691ad246c9aa1abe9b7fdc0",
+    "figures/figure1_pipeline.svg": "ba517bd8b37ef61bccf72252b5ee1fa69753454158ae9b75ee5a3f5a38e36350",
+    "figures/figure2_pair_selectivity.png": "b3ca0aa2c9ad5226bbf717253587c17aa3c8c5674600b91437fadb11dc2c388f",
+    "figures/figure2_pair_selectivity.svg": "ad20c8c6e03705c4ed00636ac278fbaed8d7d482147edeab6a170b803bdd9061",
+    "figures/figure3_causal_decomposition.png": "c3848a88fbbf03e8909909988384d605ce487149963d70cd8af7997d9df8bb76",
+    "figures/figure3_causal_decomposition.svg": "c61fafbb0021184bc10112653b81fdbe1e0c96a7a5900c24465da15cef8e2848",
+    "paper_results.tex": "0f9f39609c906cc14b279f23fc612ab7ee7a7f6fdea3adc1fd83d86c28c7efe5",
+    "provenance/B_behavior_summary.json": "fee1c89201c2d86c400cd695026cb81ffdcff9a487c90ed75bc4f3eb6c088c90",
+    "provenance/B_mechanism_summary.json": "49c74c8f17c437e2959d9663eae08625ef49739c736fbb693386adc1bcd36249",
+    "provenance/C_behavior_summary.json": "1ad85ea0b47daa57dc6107ced4c9d6c96d5be9fadcbc80b6da7fa7ba2a77e3c8",
+    "provenance/C_mechanism_summary.json": "ef877f3f61e2411501221757a54e22add97755d585b26e8b2d39d2037bfda760",
+    "provenance/C_transfer_summary.json": "c6158da78cd22f813c9ab02f977d6266e1a1a8c914a00e6f0e8044a9cdd01111",
+    "provenance/holdout_summary.json": "42849104ffc8e60812938f64108d0b436512fa1e46483303971c593eb1353da4",
+    "provenance/manifest.json": "2e2a3f5b1fbbf9346f3bba882276dd3940214e4416b6783f060cf14228479c9d",
+    "provenance/sentence_end_patch_summary.json": "ec5011b1b1a76eaa2dd8ebe32c60fd5a5e0cd6cf2e16da0bcd3987de1b10727f",
+    "tables/table1_confirmatory_core.csv": "895c924e9f76b80e42bbf392ef4a0af9337812285b2803a2abda72343807c063",
+    "tables/table2_development_to_confirmatory.csv": "c2974b7522affea45a3edd67bf8c62120008dc4b9d0015dfd7fc4b22031f38a1",
+    "tables/table3_secondary_exploratory.csv": "95825b1aa734fde4a66daac8af043c2fa4df64a9dc888a6ef5998c0d84628670"
+  }
+}

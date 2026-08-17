@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-08-17T04:12:55.017073+00:00",
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "tokenizer_class": "GemmaTokenizer",
+  "chat_template_sha256": "ecd6ae513fe103f0eb62e8ab5bfa8d0fe45c1074fa398b089c93a7e70c15cfd6",
+  "python": "3.14.6",
+  "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "torch": "2.13.0",
+  "transformers": "5.15.0",
+  "huggingface_hub": "1.27.0",
+  "cuda_available": false,
+  "mps_built": true,
+  "mps_available": true,
+  "selected_runtime_device": "mps",
+  "selected_runtime_dtype": "bfloat16",
+  "config": {
+    "schema_version": "1.0",
+    "model_id": "google/gemma-2-2b-it",
+    "delimiter": "### END OF HISTORIES ###",
+    "n_items": 6,
+    "n_identities": 2,
+    "min_pairwise_disagreements": 6,
+    "answer_candidates": [
+      "A",
+      "B"
+    ],
+    "dev_seed": 20260816,
+    "conditions": [
+      "A",
+      "B",
+      "C"
+    ],
+    "behavior_gate_accuracy": 0.8,
+    "prompt_template_id": "v1_base",
+    "runtime_policy": {
+      "cuda": "bfloat16",
+      "mps": "float16",
+      "cpu": "float32"
+    }
+  }
+}

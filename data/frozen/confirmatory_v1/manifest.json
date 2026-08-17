@@ -1,0 +1,21 @@
+{
+  "protocol_version": "confirmatory_v1.0",
+  "seed": 202608170218,
+  "n_worlds": 64,
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "sha256": {
+    "notes/CONFIRMATORY_PROTOCOL_FROZEN.md": "b64ae23cfadcd98912cdbadaf61d399b34c9344f85996f7a408fff6915e52068",
+    "configs/confirmatory_v1.json": "890006ed039906f6bd4bb2a4e82384f0cd741be4164e20f54136994a6c898022",
+    "scripts/16_freeze_confirmatory_dataset.py": "41a01189045e0ca325100e10f2765e83013ec31179fa641234c197cad8bab0f7",
+    "data/frozen/confirmatory_v1/worlds.jsonl": "e25367d7fa5ee478ee45f00727bc0aea71e66b13e7b110f64531ae4bde606c7e",
+    "data/frozen/confirmatory_v1/B.jsonl": "b3cfd7c7b533b53841e6e4a7987979952f7b8be65038555d567f86089fcac5e7",
+    "data/frozen/confirmatory_v1/C.jsonl": "2032a3e028f1cc908ae70bce2d329c41ae5b286c14c3a5b5f02108dc86ee71fe"
+  },
+  "freeze_rules": [
+    "Do not edit frozen files in place.",
+    "Do not regenerate after seeing confirmatory outputs.",
+    "Any required post-output repair creates confirmatory_v2 with a new seed.",
+    "Sequential order: B behavior -> B mechanism -> C behavior -> C mechanism."
+  ]
+}

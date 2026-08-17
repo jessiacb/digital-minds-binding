@@ -1,0 +1,7 @@
+{
+  "stage": "C_behavior",
+  "gate_pass": true,
+  "accuracy_dual": 0.921875,
+  "mean_correct_margin_dual": 2.0458984375,
+  "runner_sha256": "47132888a0e7c3130b416c8be9221bf7bf5d656f25f461ff8fd4d674ee505e88"
+}

@@ -1,0 +1,79 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "seed": 20260817,
+  "n_pairs_per_family": 16,
+  "families": {
+    "I0_yes_no": {
+      "n_rows": 32,
+      "score_accuracy": 0.9375,
+      "generation_accuracy": 0.9375,
+      "pair_both_correct_score_rate": 0.875,
+      "pair_both_correct_generation_rate": 0.875,
+      "score_prediction_counts": {
+        "No": 16,
+        "Yes": 16
+      }
+    },
+    "I1_item_name": {
+      "n_rows": 32,
+      "score_accuracy": 0.71875,
+      "generation_accuracy": 0.71875,
+      "pair_both_correct_score_rate": 0.625,
+      "pair_both_correct_generation_rate": 0.625,
+      "score_prediction_counts": {
+        "Beri": 4,
+        "Cavo": 0,
+        "Daro": 1,
+        "Demi": 0,
+        "Eral": 2,
+        "Falo": 0,
+        "Gavi": 4,
+        "Iven": 0,
+        "Jora": 0,
+        "Kemi": 3,
+        "Korin": 2,
+        "Lumi": 2,
+        "Mavi": 0,
+        "Naro": 0,
+        "Nemi": 3,
+        "Pela": 3,
+        "Ravo": 0,
+        "Sorel": 3,
+        "Talen": 2,
+        "Teri": 2,
+        "Varo": 1
+      }
+    },
+    "I2_code_xy": {
+      "n_rows": 32,
+      "score_accuracy": 0.5,
+      "generation_accuracy": 0.5,
+      "pair_both_correct_score_rate": 0.0,
+      "pair_both_correct_generation_rate": 0.0,
+      "score_prediction_counts": {
+        "X": 32,
+        "Y": 0
+      }
+    },
+    "I3_ab_inline": {
+      "n_rows": 32,
+      "score_accuracy": 0.84375,
+      "generation_accuracy": 0.84375,
+      "pair_both_correct_score_rate": 0.6875,
+      "pair_both_correct_generation_rate": 0.6875,
+      "score_prediction_counts": {
+        "A": 13,
+        "B": 19
+      }
+    }
+  },
+  "interpretation": [
+    "I0 high: the model understands the direct relation in a boolean interface.",
+    "I1 high: item-name response is a viable behavior interface without arbitrary option labels.",
+    "I2 high: arbitrary output codes can work if the mapping is made explicit and counterbalanced.",
+    "I3 low with I0/I1 high: A/B verbalizer itself is the problem.",
+    "All low: investigate prompt/checkpoint capability before any binding task."
+  ],
+  "note": "Development-only response-interface audit. No B/C or activation results."
+}

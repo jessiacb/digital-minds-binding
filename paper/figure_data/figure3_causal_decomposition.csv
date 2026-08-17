@@ -1,0 +1,7 @@
+mask,label,mean_delta_cf,median_delta_cf,ci_low,ci_high,fraction_pair_means_positive,condition
+queried_sentence_ends,Queried identity,0.54736328125,0.4375,0.41259765625,0.68701171875,0.859375,B: stated
+nonqueried_sentence_ends,Nonqueried identity,-0.2099609375,-0.09375,-0.326171875,-0.09765625,0.25,B: stated
+all_sentence_ends,All four carriers,0.35205078125,0.375,0.1904296875,0.5126953125,0.703125,B: stated
+queried_sentence_ends,Queried identity,0.5751953125,0.5625,0.482421875,0.671875,0.96875,C: revealed
+nonqueried_sentence_ends,Nonqueried identity,-0.5693359375,-0.4375,-0.6708984375,-0.474609375,0.015625,C: revealed
+all_sentence_ends,All four carriers,0.0126953125,0.0,-0.1171875,0.142578125,0.453125,C: revealed

@@ -1,0 +1,1932 @@
+{
+  "summary": {
+    "model_id": "google/gemma-2-2b-it",
+    "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+    "n_cases": 8,
+    "current_score_ab_accuracy": 0.5,
+    "joint_plain_accuracy": 0.5,
+    "joint_leading_space_accuracy": 0.5,
+    "joint_newline_accuracy": 0.5,
+    "direct_item_score_accuracy": 0.375,
+    "all_plain_candidate_tokenizations_match_independent": true,
+    "note": "Development-only scorer/prompt-interface audit. No B/C or activation results."
+  },
+  "cases": [
+    {
+      "case": 1,
+      "prompt": "For K, Varo comes before Nemi.\n\nOption A: Varo\nOption B: Nemi\nFor K, which option comes earlier? Answer only A or B.",
+      "gold_label": "A",
+      "gold_item": "Varo",
+      "current_score_ab": {
+        "logp_A": -0.011612203903496265,
+        "logp_B": -6.574112415313721,
+        "predicted_label": "A",
+        "margin_A_minus_B": 6.562500211410224,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.011612203903496265,
+          "B_logprob": -6.574112415313721,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -12.386611938476562,
+          "B_logprob": -21.492568969726562,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -10.013506889343262,
+          "B_logprob": -14.152316093444824,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Varo",
+        "wrong_item": "Nemi",
+        "gold_logprob": -18.215131759643555,
+        "wrong_logprob": -9.824715614318848,
+        "correct": false,
+        "gold_tokenization": {
+          "suffix_ids": [
+            5364,
+            235253
+          ],
+          "suffix_tokens": [
+            "Var",
+            "o"
+          ],
+          "independent_ids": [
+            5364,
+            235253
+          ],
+          "independent_tokens": [
+            "Var",
+            "o"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235300,
+            31545
+          ],
+          "suffix_tokens": [
+            "N",
+            "emi"
+          ],
+          "independent_ids": [
+            235300,
+            31545
+          ],
+          "independent_tokens": [
+            "N",
+            "emi"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.011612203903496265
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -5.949112415313721
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -6.136612415313721
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -6.574112415313721
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -6.761612415313721
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -7.011612415313721
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -7.199112415313721
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -7.261612415313721
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -7.886612415313721
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -8.636611938476562
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -8.886611938476562
+        },
+        {
+          "token_id": 1718,
+          "decoded": "It",
+          "logprob": -9.261611938476562
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "prompt": "For M, Talen comes before Sorel.\n\nOption A: Sorel\nOption B: Talen\nFor M, which option comes earlier? Answer only A or B.",
+      "gold_label": "B",
+      "gold_item": "Talen",
+      "current_score_ab": {
+        "logp_A": -0.0023474537301808596,
+        "logp_B": -7.502347469329834,
+        "predicted_label": "A",
+        "margin_A_minus_B": 7.500000015599653,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.0023474537301808596,
+          "B_logprob": -7.502347469329834,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -11.689846992492676,
+          "B_logprob": -22.150785446166992,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -9.753575325012207,
+          "B_logprob": -13.658803939819336,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Talen",
+        "wrong_item": "Sorel",
+        "gold_logprob": -15.315667152404785,
+        "wrong_logprob": -16.408855438232422,
+        "correct": true,
+        "gold_tokenization": {
+          "suffix_ids": [
+            22568,
+            479
+          ],
+          "suffix_tokens": [
+            "Tal",
+            "en"
+          ],
+          "independent_ids": [
+            22568,
+            479
+          ],
+          "independent_tokens": [
+            "Tal",
+            "en"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            163164,
+            235257
+          ],
+          "suffix_tokens": [
+            "Sore",
+            "l"
+          ],
+          "independent_ids": [
+            163164,
+            235257
+          ],
+          "independent_tokens": [
+            "Sore",
+            "l"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.0023474537301808596
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -7.502347469329834
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -7.689847469329834
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -7.877347469329834
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -8.502346992492676
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -8.689846992492676
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -8.814846992492676
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -9.627346992492676
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -9.814846992492676
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -10.127346992492676
+        },
+        {
+          "token_id": 3493,
+          "decoded": "There",
+          "logprob": -10.814846992492676
+        },
+        {
+          "token_id": 1718,
+          "decoded": "It",
+          "logprob": -10.877346992492676
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "prompt": "For R, Mavi comes before Korin.\n\nOption A: Mavi\nOption B: Korin\nFor R, which option comes earlier? Answer only A or B.",
+      "gold_label": "A",
+      "gold_item": "Mavi",
+      "current_score_ab": {
+        "logp_A": -0.009153544902801514,
+        "logp_B": -7.634153366088867,
+        "predicted_label": "A",
+        "margin_A_minus_B": 7.624999821186066,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.009153544902801514,
+          "B_logprob": -7.634153366088867,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -11.759153366088867,
+          "B_logprob": -22.470090866088867,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -8.948670387268066,
+          "B_logprob": -13.532146453857422,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Mavi",
+        "wrong_item": "Korin",
+        "gold_logprob": -9.589658737182617,
+        "wrong_logprob": -15.165660858154297,
+        "correct": true,
+        "gold_tokenization": {
+          "suffix_ids": [
+            235296,
+            16236
+          ],
+          "suffix_tokens": [
+            "M",
+            "avi"
+          ],
+          "independent_ids": [
+            235296,
+            16236
+          ],
+          "independent_tokens": [
+            "M",
+            "avi"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            41741,
+            473
+          ],
+          "suffix_tokens": [
+            "Kor",
+            "in"
+          ],
+          "independent_ids": [
+            41741,
+            473
+          ],
+          "independent_tokens": [
+            "Kor",
+            "in"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.009153544902801514
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -6.009153366088867
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -6.509153366088867
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -6.946653366088867
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -7.134153366088867
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -7.259153366088867
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -7.634153366088867
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -7.759153366088867
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -8.009153366088867
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -8.634153366088867
+        },
+        {
+          "token_id": 1718,
+          "decoded": "It",
+          "logprob": -8.946653366088867
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -8.946653366088867
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "prompt": "For T, Pela comes before Daro.\n\nOption A: Daro\nOption B: Pela\nFor T, which option comes earlier? Answer only A or B.",
+      "gold_label": "B",
+      "gold_item": "Pela",
+      "current_score_ab": {
+        "logp_A": -0.02604716829955578,
+        "logp_B": -5.151047229766846,
+        "predicted_label": "A",
+        "margin_A_minus_B": 5.12500006146729,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.02604716829955578,
+          "B_logprob": -5.151047229766846,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -11.651046752929688,
+          "B_logprob": -18.885421752929688,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -9.842029571533203,
+          "B_logprob": -11.750434875488281,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Pela",
+        "wrong_item": "Daro",
+        "gold_logprob": -10.632641792297363,
+        "wrong_logprob": -9.12265396118164,
+        "correct": false,
+        "gold_tokenization": {
+          "suffix_ids": [
+            235295,
+            3870
+          ],
+          "suffix_tokens": [
+            "P",
+            "ela"
+          ],
+          "independent_ids": [
+            235295,
+            3870
+          ],
+          "independent_tokens": [
+            "P",
+            "ela"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235299,
+            6419
+          ],
+          "suffix_tokens": [
+            "D",
+            "aro"
+          ],
+          "independent_ids": [
+            235299,
+            6419
+          ],
+          "independent_tokens": [
+            "D",
+            "aro"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.02604716829955578
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -5.151047229766846
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -5.651047229766846
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -5.651047229766846
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -5.713547229766846
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -6.088547229766846
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -6.151047229766846
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -6.401047229766846
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -7.526047229766846
+        },
+        {
+          "token_id": 1469,
+          "decoded": "To",
+          "logprob": -7.963547229766846
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -8.026046752929688
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -8.401046752929688
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "prompt": "For V, Lumi comes before Ravo.\n\nOption A: Lumi\nOption B: Ravo\nFor V, which option comes earlier? Answer only A or B.",
+      "gold_label": "A",
+      "gold_item": "Lumi",
+      "current_score_ab": {
+        "logp_A": -0.005910182371735573,
+        "logp_B": -7.255910396575928,
+        "predicted_label": "A",
+        "margin_A_minus_B": 7.250000214204192,
+        "prompt_tokens": 44
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.005910182371735573,
+          "B_logprob": -7.255910396575928,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -11.69340991973877,
+          "B_logprob": -21.802785873413086,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -9.320770263671875,
+          "B_logprob": -13.215516090393066,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Lumi",
+        "wrong_item": "Ravo",
+        "gold_logprob": -11.63090991973877,
+        "wrong_logprob": -11.60302448272705,
+        "correct": false,
+        "gold_tokenization": {
+          "suffix_ids": [
+            213739
+          ],
+          "suffix_tokens": [
+            "Lumi"
+          ],
+          "independent_ids": [
+            213739
+          ],
+          "independent_tokens": [
+            "Lumi"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235294,
+            18257
+          ],
+          "suffix_tokens": [
+            "R",
+            "avo"
+          ],
+          "independent_ids": [
+            235294,
+            18257
+          ],
+          "independent_tokens": [
+            "R",
+            "avo"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.005910182371735573
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -6.943410396575928
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -7.255910396575928
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -7.380910396575928
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -7.443410396575928
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -7.568410396575928
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -7.943410396575928
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -8.06840991973877
+        },
+        {
+          "token_id": 235330,
+          "decoded": "V",
+          "logprob": -8.06840991973877
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -8.13090991973877
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -8.94340991973877
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -9.19340991973877
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "prompt": "For Z, Teri comes before Sena.\n\nOption A: Sena\nOption B: Teri\nFor Z, which option comes earlier? Answer only A or B.",
+      "gold_label": "B",
+      "gold_item": "Teri",
+      "current_score_ab": {
+        "logp_A": -0.0032667152117937803,
+        "logp_B": -7.06576681137085,
+        "predicted_label": "A",
+        "margin_A_minus_B": 7.062500096159056,
+        "prompt_tokens": 42
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.0032667152117937803,
+          "B_logprob": -7.06576681137085,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -12.378266334533691,
+          "B_logprob": -22.643892288208008,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -10.379101753234863,
+          "B_logprob": -12.858833312988281,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Teri",
+        "wrong_item": "Sena",
+        "gold_logprob": -17.2532958984375,
+        "wrong_logprob": -14.07425594329834,
+        "correct": false,
+        "gold_tokenization": {
+          "suffix_ids": [
+            6344,
+            235252
+          ],
+          "suffix_tokens": [
+            "Ter",
+            "i"
+          ],
+          "independent_ids": [
+            6344,
+            235252
+          ],
+          "independent_tokens": [
+            "Ter",
+            "i"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235277,
+            3246
+          ],
+          "suffix_tokens": [
+            "S",
+            "ena"
+          ],
+          "independent_ids": [
+            235277,
+            3246
+          ],
+          "independent_tokens": [
+            "S",
+            "ena"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.0032667152117937803
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -7.06576681137085
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -7.12826681137085
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -7.75326681137085
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -7.94076681137085
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -8.690766334533691
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -8.753266334533691
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -9.253266334533691
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -9.565766334533691
+        },
+        {
+          "token_id": 235382,
+          "decoded": "Z",
+          "logprob": -9.690766334533691
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -9.940766334533691
+        },
+        {
+          "token_id": 3493,
+          "decoded": "There",
+          "logprob": -11.128266334533691
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "prompt": "For Q, Veli comes before Naro.\n\nOption A: Veli\nOption B: Naro\nFor Q, which option comes earlier? Answer only A or B.",
+      "gold_label": "A",
+      "gold_item": "Veli",
+      "current_score_ab": {
+        "logp_A": -0.00602761609479785,
+        "logp_B": -7.818527698516846,
+        "predicted_label": "A",
+        "margin_A_minus_B": 7.812500082422048,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.00602761609479785,
+          "B_logprob": -7.818527698516846,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -12.131027221679688,
+          "B_logprob": -22.959152221679688,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -9.94514274597168,
+          "B_logprob": -14.5941162109375,
+          "predicted_label": "A",
+          "correct": true,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Veli",
+        "wrong_item": "Naro",
+        "gold_logprob": -12.507170677185059,
+        "wrong_logprob": -8.907404899597168,
+        "correct": false,
+        "gold_tokenization": {
+          "suffix_ids": [
+            9411,
+            515
+          ],
+          "suffix_tokens": [
+            "Ve",
+            "li"
+          ],
+          "independent_ids": [
+            9411,
+            515
+          ],
+          "independent_tokens": [
+            "Ve",
+            "li"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235300,
+            6419
+          ],
+          "suffix_tokens": [
+            "N",
+            "aro"
+          ],
+          "independent_ids": [
+            235300,
+            6419
+          ],
+          "independent_tokens": [
+            "N",
+            "aro"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.00602761609479785
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -6.568527698516846
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -7.131027698516846
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -7.443527698516846
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -7.568527698516846
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -7.818527698516846
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -7.818527698516846
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -7.943527698516846
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -8.068527221679688
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -8.756027221679688
+        },
+        {
+          "token_id": 235300,
+          "decoded": "N",
+          "logprob": -8.881027221679688
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -9.256027221679688
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "prompt": "For N, Kemi comes before Falo.\n\nOption A: Falo\nOption B: Kemi\nFor N, which option comes earlier? Answer only A or B.",
+      "gold_label": "B",
+      "gold_item": "Kemi",
+      "current_score_ab": {
+        "logp_A": -0.016044670715928078,
+        "logp_B": -4.766044616699219,
+        "predicted_label": "A",
+        "margin_A_minus_B": 4.749999945983291,
+        "prompt_tokens": 46
+      },
+      "joint_candidate_variants": {
+        "plain": {
+          "A_logprob": -0.016044670715928078,
+          "B_logprob": -4.766044616699219,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280
+            ],
+            "suffix_tokens": [
+              "A"
+            ],
+            "independent_ids": [
+              235280
+            ],
+            "independent_tokens": [
+              "A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305
+            ],
+            "suffix_tokens": [
+              "B"
+            ],
+            "independent_ids": [
+              235305
+            ],
+            "independent_tokens": [
+              "B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "leading_space": {
+          "A_logprob": -11.516044616699219,
+          "B_logprob": -18.68791961669922,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              586
+            ],
+            "suffix_tokens": [
+              " A"
+            ],
+            "independent_ids": [
+              586
+            ],
+            "independent_tokens": [
+              " A"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              599
+            ],
+            "suffix_tokens": [
+              " B"
+            ],
+            "independent_ids": [
+              599
+            ],
+            "independent_tokens": [
+              " B"
+            ],
+            "matches_independent_tokenization": true
+          }
+        },
+        "newline": {
+          "A_logprob": -9.580169677734375,
+          "B_logprob": -11.167205810546875,
+          "predicted_label": "A",
+          "correct": false,
+          "A_tokenization": {
+            "suffix_ids": [
+              235280,
+              108
+            ],
+            "suffix_tokens": [
+              "A",
+              "\n"
+            ],
+            "independent_ids": [
+              235280,
+              108
+            ],
+            "independent_tokens": [
+              "A",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          },
+          "B_tokenization": {
+            "suffix_ids": [
+              235305,
+              108
+            ],
+            "suffix_tokens": [
+              "B",
+              "\n"
+            ],
+            "independent_ids": [
+              235305,
+              108
+            ],
+            "independent_tokens": [
+              "B",
+              "\n"
+            ],
+            "matches_independent_tokenization": true
+          }
+        }
+      },
+      "direct_item_scoring": {
+        "gold_item": "Kemi",
+        "wrong_item": "Falo",
+        "gold_logprob": -12.21072769165039,
+        "wrong_logprob": -12.282074928283691,
+        "correct": true,
+        "gold_tokenization": {
+          "suffix_ids": [
+            235333,
+            31545
+          ],
+          "suffix_tokens": [
+            "K",
+            "emi"
+          ],
+          "independent_ids": [
+            235333,
+            31545
+          ],
+          "independent_tokens": [
+            "K",
+            "emi"
+          ],
+          "matches_independent_tokenization": true
+        },
+        "wrong_tokenization": {
+          "suffix_ids": [
+            235311,
+            6485
+          ],
+          "suffix_tokens": [
+            "F",
+            "alo"
+          ],
+          "independent_ids": [
+            235311,
+            6485
+          ],
+          "independent_tokens": [
+            "F",
+            "alo"
+          ],
+          "matches_independent_tokenization": true
+        }
+      },
+      "greedy_generation": "A \n",
+      "greedy_first_line": "A",
+      "top_next_tokens": [
+        {
+          "token_id": 235280,
+          "decoded": "A",
+          "logprob": -0.016044670715928078
+        },
+        {
+          "token_id": 235305,
+          "decoded": "B",
+          "logprob": -4.766044616699219
+        },
+        {
+          "token_id": 688,
+          "decoded": "**",
+          "logprob": -6.453544616699219
+        },
+        {
+          "token_id": 651,
+          "decoded": "The",
+          "logprob": -6.641044616699219
+        },
+        {
+          "token_id": 1261,
+          "decoded": "Answer",
+          "logprob": -6.953544616699219
+        },
+        {
+          "token_id": 1596,
+          "decoded": "This",
+          "logprob": -6.953544616699219
+        },
+        {
+          "token_id": 4858,
+          "decoded": "Here",
+          "logprob": -7.141044616699219
+        },
+        {
+          "token_id": 61232,
+          "decoded": "Neither",
+          "logprob": -8.016044616699219
+        },
+        {
+          "token_id": 2045,
+          "decoded": "You",
+          "logprob": -8.078544616699219
+        },
+        {
+          "token_id": 12496,
+          "decoded": "Since",
+          "logprob": -9.016044616699219
+        },
+        {
+          "token_id": 7941,
+          "decoded": "Option",
+          "logprob": -9.203544616699219
+        },
+        {
+          "token_id": 235300,
+          "decoded": "N",
+          "logprob": -9.328544616699219
+        }
+      ]
+    }
+  ]
+}

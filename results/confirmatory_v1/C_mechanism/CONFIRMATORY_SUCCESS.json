@@ -1,0 +1,12 @@
+{
+  "stage": "C_mechanism",
+  "confirmatory_success": true,
+  "mean_selectivity": 1.14453125,
+  "pair_cluster_bootstrap_95_ci": [
+    1.01953125,
+    1.2676025390624979
+  ],
+  "queried_history_mean_delta_cf": 0.5751953125,
+  "max_absolute_self_patch_delta": 0.0,
+  "runner_sha256": "2ae04703dbca70ffad378257a40f848f2329d023b8bf8ff3c9137e812d64fa00"
+}

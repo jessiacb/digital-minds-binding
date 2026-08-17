@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "model_id": "google/gemma-2-2b-it",
+  "delimiter": "### END OF HISTORIES ###",
+  "n_items": 6,
+  "min_pairwise_disagreements": 6,
+  "answer_candidates": ["A", "B"],
+  "dev_seed": 20260816,
+  "conditions": ["A", "B", "C"],
+  "behavior_gate_accuracy": 0.80,
+  "prompt_template_id": "v1_base"
+}

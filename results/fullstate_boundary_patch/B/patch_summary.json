@@ -1,0 +1,339 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "condition": "B",
+  "n_pairs": 8,
+  "n_directions": 16,
+  "n_layers": 26,
+  "site": "post-decoder-layer residual at final token of fixed delimiter",
+  "intervention": "replace one delimiter-token residual vector with counterfactual donor vector",
+  "endpoint": "delta_cf = change in Yes-minus-No margin signed toward donor's counterfactual answer",
+  "best_layer_by_dev_mean_delta_cf": {
+    "layer": 5,
+    "n_directions": 16,
+    "mean_delta_cf": 0.0234375,
+    "median_delta_cf": 0.0,
+    "fraction_delta_positive": 0.3125,
+    "donor_prediction_rate": 0.0,
+    "bootstrap_95_ci": [
+      -0.015625,
+      0.0625
+    ]
+  },
+  "layer_summary": [
+    {
+      "layer": 0,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.25,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0625,
+        0.0390625
+      ]
+    },
+    {
+      "layer": 1,
+      "n_directions": 16,
+      "mean_delta_cf": -0.046875,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.1015625,
+        0.0078125
+      ]
+    },
+    {
+      "layer": 2,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.046875,
+        0.03125
+      ]
+    },
+    {
+      "layer": 3,
+      "n_directions": 16,
+      "mean_delta_cf": -0.046875,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.09375,
+        0.0
+      ]
+    },
+    {
+      "layer": 4,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.25,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.09375,
+        0.03125
+      ]
+    },
+    {
+      "layer": 5,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0234375,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.3125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.015625,
+        0.0625
+      ]
+    },
+    {
+      "layer": 6,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0625,
+        0.0
+      ]
+    },
+    {
+      "layer": 7,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0625,
+        0.0
+      ]
+    },
+    {
+      "layer": 8,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0390625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0703125,
+        0.0
+      ]
+    },
+    {
+      "layer": 9,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0234375,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.078125,
+        0.0390625
+      ]
+    },
+    {
+      "layer": 10,
+      "n_directions": 16,
+      "mean_delta_cf": -0.046875,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.09375,
+        0.0
+      ]
+    },
+    {
+      "layer": 11,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.046875,
+        0.015625
+      ]
+    },
+    {
+      "layer": 12,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0703125,
+        0.0078125
+      ]
+    },
+    {
+      "layer": 13,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0546875,
+        0.0234375
+      ]
+    },
+    {
+      "layer": 14,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0390625,
+        0.0390625
+      ]
+    },
+    {
+      "layer": 15,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.03125,
+        0.015625
+      ]
+    },
+    {
+      "layer": 16,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0546875,
+        0.0234375
+      ]
+    },
+    {
+      "layer": 17,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.046875,
+        0.03125
+      ]
+    },
+    {
+      "layer": 18,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.03125,
+        0.015625
+      ]
+    },
+    {
+      "layer": 19,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.015625,
+        0.03125
+      ]
+    },
+    {
+      "layer": 20,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.1875,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0390625,
+        0.0390625
+      ]
+    },
+    {
+      "layer": 21,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0390625,
+        0.0234375
+      ]
+    },
+    {
+      "layer": 22,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.046875,
+        0.015625
+      ]
+    },
+    {
+      "layer": 23,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.03125,
+        0.015625
+      ]
+    },
+    {
+      "layer": 24,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0234375,
+        0.0
+      ]
+    },
+    {
+      "layer": 25,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "interpretation_limit": "This is full-state localization only. A positive result does not establish a selective binding subspace; a null can mean the delimiter token is not the causal communication site.",
+  "note": "Development-only activation localization. Run Condition B before C. Layer selection here must not use confirmatory test data."
+}

@@ -1,0 +1,88 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "condition": "B",
+  "status": "activation holdout validation",
+  "development_pair_ids_excluded": [
+    "binary-0000-B",
+    "binary-0001-B",
+    "binary-0002-B",
+    "binary-0003-B",
+    "binary-0004-B",
+    "binary-0005-B",
+    "binary-0006-B",
+    "binary-0007-B"
+  ],
+  "holdout_pair_ids": [
+    "binary-0008-B",
+    "binary-0009-B",
+    "binary-0010-B",
+    "binary-0011-B",
+    "binary-0012-B",
+    "binary-0013-B",
+    "binary-0014-B",
+    "binary-0015-B",
+    "binary-0016-B",
+    "binary-0017-B",
+    "binary-0018-B",
+    "binary-0019-B",
+    "binary-0020-B",
+    "binary-0021-B",
+    "binary-0022-B",
+    "binary-0023-B"
+  ],
+  "n_holdout_pairs": 16,
+  "frozen_site": "layer_5",
+  "frozen_carrier": "two final-period contextual residuals belonging to each identity",
+  "primary_endpoint": "pair-level mean of queried_sentence_ends delta_cf minus nonqueried_sentence_ends delta_cf",
+  "bootstrap_unit": "counterfactual pair",
+  "primary_result": {
+    "mean_selectivity": 0.697265625,
+    "pair_cluster_bootstrap_95_ci": [
+      0.39453125,
+      1.029296875
+    ],
+    "fraction_holdout_pairs_selectivity_positive": 0.9375,
+    "pair_selectivity_values": {
+      "binary-0008-B": 1.5,
+      "binary-0009-B": 0.21875,
+      "binary-0010-B": 1.875,
+      "binary-0011-B": 1.125,
+      "binary-0012-B": 0.25,
+      "binary-0013-B": 1.8125,
+      "binary-0014-B": 0.6875,
+      "binary-0015-B": 0.21875,
+      "binary-0016-B": 1.5,
+      "binary-0017-B": 0.3125,
+      "binary-0018-B": -0.09375,
+      "binary-0019-B": 0.125,
+      "binary-0020-B": 0.625,
+      "binary-0021-B": 0.875,
+      "binary-0022-B": 0.0625,
+      "binary-0023-B": 0.0625
+    }
+  },
+  "queried_history": {
+    "n_directions": 32,
+    "mean_delta_cf": 0.451171875,
+    "fraction_delta_positive": 0.75,
+    "donor_prediction_rate": 0.09375
+  },
+  "nonqueried_history": {
+    "n_directions": 32,
+    "mean_delta_cf": -0.24609375,
+    "fraction_delta_positive": 0.125,
+    "donor_prediction_rate": 0.09375
+  },
+  "all_history": {
+    "n_directions": 32,
+    "mean_delta_cf": 0.228515625,
+    "fraction_delta_positive": 0.5625,
+    "donor_prediction_rate": 0.09375
+  },
+  "max_absolute_self_patch_delta": 0.0,
+  "predeclared_validation_rule": "SUCCESS iff mean selectivity > 0, pair-cluster bootstrap 95% CI lower bound > 0, queried-history mean delta_cf > 0, and all self-patch sentinel deltas are exactly zero.",
+  "validation_success": true,
+  "next_step_rule": "If SUCCESS, the layer-5 sentence-end carrier is locked for the first Condition-C development activation test. If FAIL, do not run C; revisit localization.",
+  "note": "No layer or carrier selection is performed on these holdout activation pairs."
+}

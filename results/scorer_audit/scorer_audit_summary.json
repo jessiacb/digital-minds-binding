@@ -1,0 +1,12 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "n_cases": 8,
+  "current_score_ab_accuracy": 0.5,
+  "joint_plain_accuracy": 0.5,
+  "joint_leading_space_accuracy": 0.5,
+  "joint_newline_accuracy": 0.5,
+  "direct_item_score_accuracy": 0.375,
+  "all_plain_candidate_tokenizations_match_independent": true,
+  "note": "Development-only scorer/prompt-interface audit. No B/C or activation results."
+}

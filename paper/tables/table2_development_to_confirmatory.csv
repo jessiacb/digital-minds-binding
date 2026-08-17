@@ -1,0 +1,6 @@
+Stage,Sample,Frozen/tuned status,Mean selectivity,95% CI low,95% CI high,Positive-pair/direction fraction
+B sentence-end localization,8 development B pairs,Layer selected here,1.07421875,0.6561523437500001,1.5234375,0.875
+B activation holdout,16 untouched development B pairs,Layer 5/carrier frozen from prior 8,0.697265625,0.39453125,1.029296875,0.9375
+B→C development transfer,24 development C pairs,No C-specific layer/carrier tuning,0.8645833333333334,0.6901041666666666,1.0364583333333333,1.0
+Confirmatory B mechanism,64 fresh B pairs,Hard-frozen confirmatory v1,0.75732421875,0.5673828125,0.9462890625,0.8125
+Confirmatory C mechanism,64 fresh C pairs,Hard-frozen confirmatory v1,1.14453125,1.01953125,1.2676025390624979,1.0

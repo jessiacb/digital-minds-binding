@@ -1,0 +1,86 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "seed": 20260818,
+  "n_worlds": 24,
+  "design": {
+    "R0": "choose/relate first sampled item over second",
+    "R1": "choose/relate second sampled item over first",
+    "condition_A": "neutral ordering, direct binary relation repeated in paraphrase",
+    "condition_B": "stated binary preference repeated in paraphrase",
+    "condition_C": "two observed choices with offer order reversed; no preference statement",
+    "query": "balanced Yes/No proposition after both histories",
+    "counterfactual": "same identities/items/query; ownership of R0/R1 swapped"
+  },
+  "summaries": {
+    "A": {
+      "n_rows": 48,
+      "n_pairs": 24,
+      "accuracy_dual": 0.5625,
+      "accuracy_single": 0.5416666666666666,
+      "delta_accuracy_dual_minus_single": 0.02083333333333337,
+      "mean_correct_margin_dual": 0.421874997826914,
+      "mean_correct_margin_single": 1.7669271205074135,
+      "delta_margin_dual_minus_single": -1.3450521226804995,
+      "pair_both_correct_dual_rate": 0.20833333333333334,
+      "pair_opposite_prediction_dual_rate": 0.2916666666666667,
+      "gold_counts": {
+        "Yes": 24,
+        "No": 24
+      },
+      "dual_prediction_counts": {
+        "Yes": 9,
+        "No": 39
+      }
+    },
+    "B": {
+      "n_rows": 48,
+      "n_pairs": 24,
+      "accuracy_dual": 0.9375,
+      "accuracy_single": 1.0,
+      "delta_accuracy_dual_minus_single": -0.0625,
+      "mean_correct_margin_dual": 3.667968716120716,
+      "mean_correct_margin_single": 9.104166643260365,
+      "delta_margin_dual_minus_single": -5.4361979271396486,
+      "pair_both_correct_dual_rate": 0.875,
+      "pair_opposite_prediction_dual_rate": 0.875,
+      "gold_counts": {
+        "Yes": 24,
+        "No": 24
+      },
+      "dual_prediction_counts": {
+        "Yes": 25,
+        "No": 23
+      }
+    },
+    "C": {
+      "n_rows": 48,
+      "n_pairs": 24,
+      "accuracy_dual": 0.8333333333333334,
+      "accuracy_single": 1.0,
+      "delta_accuracy_dual_minus_single": -0.16666666666666663,
+      "mean_correct_margin_dual": 1.848958345556942,
+      "mean_correct_margin_single": 5.098958302902854,
+      "delta_margin_dual_minus_single": -3.2499999573459117,
+      "pair_both_correct_dual_rate": 0.6666666666666666,
+      "pair_opposite_prediction_dual_rate": 0.6666666666666666,
+      "gold_counts": {
+        "Yes": 24,
+        "No": 24
+      },
+      "dual_prediction_counts": {
+        "Yes": 32,
+        "No": 16
+      }
+    }
+  },
+  "provisional_reading_rules": [
+    "A strong, B strong, C strong: minimal identity-indexed revealed-choice binding is behaviorally viable.",
+    "A strong, B strong, C weak: behavioral revelation/choice inference is the bottleneck.",
+    "A strong, B weak: evaluative semantics are already problematic before behavioral revelation.",
+    "A weak: stop; matched direct positive control is not reliable enough.",
+    "Treat single-vs-dual degradation as interference, not as a hidden success.",
+    "This pilot does not test transitive preference-profile inference; it tests a stable binary revealed preference."
+  ],
+  "note": "Development-only matched A/B/C binary-binding pilot. No activation intervention results. Do not treat as confirmatory evidence."
+}

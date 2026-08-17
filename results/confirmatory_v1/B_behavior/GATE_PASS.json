@@ -1,0 +1,7 @@
+{
+  "stage": "B_behavior",
+  "gate_pass": true,
+  "accuracy_dual": 0.9375,
+  "mean_correct_margin_dual": 3.26123046875,
+  "runner_sha256": "47b929f3c7962c90e4e026c2e88b09edb7e945d1ffde00bc8e39941fee6819f1"
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "B_mechanism",
+  "gate_pass": true,
+  "mean_selectivity": 0.75732421875,
+  "pair_cluster_bootstrap_95_ci": [
+    0.5673828125,
+    0.9462890625
+  ],
+  "queried_history_mean_delta_cf": 0.54736328125,
+  "max_absolute_self_patch_delta": 0.0,
+  "runner_sha256": "e2f2ecfc08cc1b1beb327bb3f12e42a9ec0cfacfaf6ba8738dd9dd6869d61686"
+}

@@ -1,0 +1,59 @@
+{
+  "seed": 20260817,
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "summaries": {
+    "A0": {
+      "n_rows": 32,
+      "accuracy": 0.5,
+      "mean_correct_margin": 0.8242187892610673,
+      "n_counterfactual_pairs": 0,
+      "pair_both_correct_rate": null,
+      "pair_opposite_prediction_rate": null
+    },
+    "A1": {
+      "n_rows": 32,
+      "accuracy": 0.5,
+      "mean_correct_margin": 0.7539062660871423,
+      "n_counterfactual_pairs": 0,
+      "pair_both_correct_rate": null,
+      "pair_opposite_prediction_rate": null
+    },
+    "A2": {
+      "n_rows": 32,
+      "accuracy": 0.5,
+      "mean_correct_margin": 0.41796876439184416,
+      "n_counterfactual_pairs": 16,
+      "pair_both_correct_rate": 0.0,
+      "pair_opposite_prediction_rate": 0.0
+    },
+    "A3": {
+      "n_rows": 32,
+      "accuracy": 0.46875,
+      "mean_correct_margin": 0.21875002642627805,
+      "n_counterfactual_pairs": 16,
+      "pair_both_correct_rate": 0.0625,
+      "pair_opposite_prediction_rate": 0.1875
+    },
+    "A4_single": {
+      "n_rows": 20,
+      "accuracy": 0.7,
+      "mean_correct_margin": 1.371874986961484,
+      "n_counterfactual_pairs": 10,
+      "pair_both_correct_rate": 0.4,
+      "pair_opposite_prediction_rate": 0.4
+    },
+    "A4_dual": {
+      "n_rows": 20,
+      "accuracy": 0.5,
+      "mean_correct_margin": -0.07812502197921276,
+      "n_counterfactual_pairs": 10,
+      "pair_both_correct_rate": 0.0,
+      "pair_opposite_prediction_rate": 0.0
+    }
+  },
+  "interpretation_hints": [
+    "A0 < 0.90: basic prompt/scorer/direct-retrieval performance is not near ceiling. Stop before mechanistic work."
+  ],
+  "note": "Development diagnostic only. Thresholds here diagnose task capability; they are not confirmatory hypothesis tests."
+}

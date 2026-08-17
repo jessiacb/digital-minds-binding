@@ -1,0 +1,16 @@
+{
+  "condition": "A",
+  "split": "dev",
+  "n_rows": 20,
+  "n_counterfactual_pairs": 10,
+  "accuracy_dual": 0.5,
+  "accuracy_single": 0.7,
+  "mean_correct_margin_dual": -0.07812502197921276,
+  "mean_correct_margin_single": 1.371874986961484,
+  "pair_both_correct_rate": 0.0,
+  "pair_opposite_prediction_rate": 0.0,
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "delta_accuracy_dual_minus_single": -0.19999999999999996,
+  "delta_margin_dual_minus_single": -1.4500000089406966
+}

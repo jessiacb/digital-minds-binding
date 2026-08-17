@@ -1,0 +1,3 @@
+Condition,Behavior dual accuracy,Behavior single accuracy,Mean dual correct margin,Mean pair selectivity,Selectivity 95% CI low,Selectivity 95% CI high,Positive-pair fraction,Queried mean delta_cf,Nonqueried mean delta_cf,All-history mean delta_cf,Self-patch max abs delta,Gate
+B: stated preference,0.9375,1.0,3.26123046875,0.75732421875,0.5673828125,0.9462890625,0.8125,0.54736328125,-0.2099609375,0.35205078125,0.0,PASS
+C: behaviorally revealed choice,0.921875,1.0,2.0458984375,1.14453125,1.01953125,1.2676025390624979,1.0,0.5751953125,-0.5693359375,0.0126953125,0.0,PASS

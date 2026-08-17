@@ -1,0 +1,78 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "status": "B-to-C frozen cross-condition activation transfer test",
+  "source_condition": "B",
+  "target_condition": "C",
+  "B_validation_reference": {
+    "frozen_site": "layer_5",
+    "frozen_carrier": "two final-period contextual residuals belonging to each identity",
+    "B_holdout_mean_selectivity": 0.697265625,
+    "B_holdout_95_ci": [
+      0.39453125,
+      1.029296875
+    ]
+  },
+  "n_C_pairs": 24,
+  "frozen_site": "layer_5",
+  "frozen_carrier": "two final-period contextual residuals belonging to each identity",
+  "primary_endpoint": "pair-level mean of queried_sentence_ends delta_cf minus nonqueried_sentence_ends delta_cf",
+  "bootstrap_unit": "counterfactual pair",
+  "primary_result": {
+    "mean_selectivity": 0.8645833333333334,
+    "pair_cluster_bootstrap_95_ci": [
+      0.6901041666666666,
+      1.0364583333333333
+    ],
+    "fraction_C_pairs_selectivity_positive": 1.0,
+    "pair_selectivity_values": {
+      "binary-0000-C": 0.625,
+      "binary-0001-C": 1.3125,
+      "binary-0002-C": 0.8125,
+      "binary-0003-C": 1.5,
+      "binary-0004-C": 0.375,
+      "binary-0005-C": 0.9375,
+      "binary-0006-C": 1.625,
+      "binary-0007-C": 0.125,
+      "binary-0008-C": 1.625,
+      "binary-0009-C": 1.0,
+      "binary-0010-C": 1.0625,
+      "binary-0011-C": 0.4375,
+      "binary-0012-C": 0.1875,
+      "binary-0013-C": 0.5,
+      "binary-0014-C": 1.3125,
+      "binary-0015-C": 0.5625,
+      "binary-0016-C": 1.0625,
+      "binary-0017-C": 0.8125,
+      "binary-0018-C": 0.625,
+      "binary-0019-C": 0.125,
+      "binary-0020-C": 0.875,
+      "binary-0021-C": 1.125,
+      "binary-0022-C": 0.875,
+      "binary-0023-C": 1.25
+    }
+  },
+  "queried_history": {
+    "n_directions": 48,
+    "mean_delta_cf": 0.4713541666666667,
+    "fraction_delta_positive": 0.7916666666666666,
+    "donor_prediction_rate": 0.1875
+  },
+  "nonqueried_history": {
+    "n_directions": 48,
+    "mean_delta_cf": -0.3932291666666667,
+    "fraction_delta_positive": 0.08333333333333333,
+    "donor_prediction_rate": 0.125
+  },
+  "all_history": {
+    "n_directions": 48,
+    "mean_delta_cf": 0.059895833333333336,
+    "fraction_delta_positive": 0.5208333333333334,
+    "donor_prediction_rate": 0.125
+  },
+  "max_absolute_self_patch_delta": 0.0,
+  "predeclared_transfer_success_rule": "SUCCESS iff mean selectivity > 0, pair-cluster bootstrap 95% CI lower bound > 0, queried-history mean delta_cf > 0, and all self-patch sentinel deltas are exactly zero.",
+  "transfer_success": true,
+  "claim_ceiling": "A success supports transfer of an identity-selective causal carrier from explicitly stated binary preference to behaviorally revealed binary choice. It does not establish a complete rebinding mechanism, a low-dimensional binding subspace, or shared exact circuitry.",
+  "note": "No layer, carrier, mask, or threshold was selected using C activation results."
+}

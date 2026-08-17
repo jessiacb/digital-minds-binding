@@ -1,0 +1,37 @@
+{
+  "protocol_version": "confirmatory_v1.0",
+  "stage": "B_behavior",
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "frozen_seed": 202608170218,
+  "n_worlds": 64,
+  "runner_sha256": "47b929f3c7962c90e4e026c2e88b09edb7e945d1ffde00bc8e39941fee6819f1",
+  "B_jsonl_sha256_verified": "b3cfd7c7b533b53841e6e4a7987979952f7b8be65038555d567f86089fcac5e7",
+  "summary": {
+    "n_rows": 128,
+    "n_pairs": 64,
+    "accuracy_dual": 0.9375,
+    "accuracy_single": 1.0,
+    "mean_correct_margin_dual": 3.26123046875,
+    "mean_correct_margin_single": 8.90478515625,
+    "delta_accuracy_dual_minus_single": -0.0625,
+    "delta_margin_dual_minus_single": -5.6435546875,
+    "pair_both_correct_dual_rate": 0.875,
+    "pair_opposite_prediction_dual_rate": 0.875,
+    "dual_prediction_counts": {
+      "Yes": 72,
+      "No": 56
+    },
+    "gold_counts": {
+      "Yes": 64,
+      "No": 64
+    }
+  },
+  "predeclared_gate": {
+    "dual_accuracy_min": 0.8,
+    "mean_dual_correct_margin_must_be_positive": true
+  },
+  "gate_pass": true,
+  "next_step": "Run frozen Condition-B mechanism.",
+  "no_peeking_statement": "This runner did not read C.jsonl and did not run any Condition-C model outputs."
+}

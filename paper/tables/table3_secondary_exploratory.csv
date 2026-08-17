@@ -1,0 +1,6 @@
+Quantity,Estimate,95% CI low,95% CI high,Notes
+Exploratory matched-world C minus B selectivity,0.38720703125,0.1630859375,0.60546875,Exploratory/descriptive only; not a preregistered superiority test.
+"B donor-answer crossing rate, queried carrier",0.1171875,,,Secondary; full answer transplantation was not required.
+"C donor-answer crossing rate, queried carrier",0.1484375,,,Secondary; full answer transplantation was not required.
+B dual behavior errors,8.0,,,8/8 were gold No; 8/8 queried identity second.
+C dual behavior errors,10.0,,,8 gold No and 2 gold Yes; descriptive only.

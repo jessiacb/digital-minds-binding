@@ -1,0 +1,47 @@
+{
+  "protocol_version": "confirmatory_v1.0",
+  "stage": "C_behavior",
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "frozen_seed": 202608170218,
+  "n_worlds": 64,
+  "runner_sha256": "47132888a0e7c3130b416c8be9221bf7bf5d656f25f461ff8fd4d674ee505e88",
+  "C_jsonl_sha256_verified": "2032a3e028f1cc908ae70bce2d329c41ae5b286c14c3a5b5f02108dc86ee71fe",
+  "prior_gate_reference": {
+    "B_behavior_gate_pass": true,
+    "B_behavior_accuracy_dual": 0.9375,
+    "B_mechanism_gate_pass": true,
+    "B_mechanism_mean_selectivity": 0.75732421875,
+    "B_mechanism_95_ci": [
+      0.5673828125,
+      0.9462890625
+    ]
+  },
+  "summary": {
+    "n_rows": 128,
+    "n_pairs": 64,
+    "accuracy_dual": 0.921875,
+    "accuracy_single": 1.0,
+    "mean_correct_margin_dual": 2.0458984375,
+    "mean_correct_margin_single": 5.37109375,
+    "delta_accuracy_dual_minus_single": -0.078125,
+    "delta_margin_dual_minus_single": -3.3251953125,
+    "pair_both_correct_dual_rate": 0.84375,
+    "pair_opposite_prediction_dual_rate": 0.84375,
+    "dual_prediction_counts": {
+      "Yes": 70,
+      "No": 58
+    },
+    "gold_counts": {
+      "Yes": 64,
+      "No": 64
+    }
+  },
+  "predeclared_gate": {
+    "dual_accuracy_min": 0.8,
+    "mean_dual_correct_margin_must_be_positive": true
+  },
+  "gate_pass": true,
+  "next_step": "Run frozen confirmatory Condition-C mechanism exactly once.",
+  "activation_statement": "This runner used no activation hooks and performed only behavioral scoring."
+}

@@ -1,0 +1,397 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "condition": "B",
+  "n_pairs": 8,
+  "n_directions": 16,
+  "patch_span": "all chat-template tokens through and including the fixed delimiter",
+  "sites": "embedding output plus post-decoder-layer residuals",
+  "endpoint": "change in Yes-minus-No margin signed toward donor answer",
+  "embedding_control": {
+    "site": "embedding",
+    "layer": -1,
+    "n_directions": 16,
+    "mean_delta_cf": 6.3984375,
+    "median_delta_cf": 5.625,
+    "fraction_delta_positive": 1.0,
+    "donor_prediction_rate": 1.0,
+    "bootstrap_95_ci": [
+      5.27333984375,
+      7.6171875
+    ]
+  },
+  "best_site_by_dev_mean_delta_cf": {
+    "site": "layer_3",
+    "layer": 3,
+    "n_directions": 16,
+    "mean_delta_cf": 6.4765625,
+    "median_delta_cf": 5.625,
+    "fraction_delta_positive": 1.0,
+    "donor_prediction_rate": 1.0,
+    "bootstrap_95_ci": [
+      5.359375,
+      7.695410156249999
+    ]
+  },
+  "max_absolute_self_patch_delta": 0.0,
+  "site_summary": [
+    {
+      "site": "embedding",
+      "layer": -1,
+      "n_directions": 16,
+      "mean_delta_cf": 6.3984375,
+      "median_delta_cf": 5.625,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.27333984375,
+        7.6171875
+      ]
+    },
+    {
+      "site": "layer_0",
+      "layer": 0,
+      "n_directions": 16,
+      "mean_delta_cf": 6.390625,
+      "median_delta_cf": 5.625,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.265625,
+        7.636816406249999
+      ]
+    },
+    {
+      "site": "layer_1",
+      "layer": 1,
+      "n_directions": 16,
+      "mean_delta_cf": 6.4375,
+      "median_delta_cf": 5.5,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.29296875,
+        7.648535156249999
+      ]
+    },
+    {
+      "site": "layer_2",
+      "layer": 2,
+      "n_directions": 16,
+      "mean_delta_cf": 6.421875,
+      "median_delta_cf": 5.625,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.25380859375,
+        7.617285156249999
+      ]
+    },
+    {
+      "site": "layer_3",
+      "layer": 3,
+      "n_directions": 16,
+      "mean_delta_cf": 6.4765625,
+      "median_delta_cf": 5.625,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.359375,
+        7.695410156249999
+      ]
+    },
+    {
+      "site": "layer_4",
+      "layer": 4,
+      "n_directions": 16,
+      "mean_delta_cf": 6.3984375,
+      "median_delta_cf": 5.375,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.26171875,
+        7.64453125
+      ]
+    },
+    {
+      "site": "layer_5",
+      "layer": 5,
+      "n_directions": 16,
+      "mean_delta_cf": 6.453125,
+      "median_delta_cf": 5.75,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 1.0,
+      "bootstrap_95_ci": [
+        5.32021484375,
+        7.636914062499997
+      ]
+    },
+    {
+      "site": "layer_6",
+      "layer": 6,
+      "n_directions": 16,
+      "mean_delta_cf": 5.71484375,
+      "median_delta_cf": 4.375,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 0.875,
+      "bootstrap_95_ci": [
+        4.52333984375,
+        7.046875
+      ]
+    },
+    {
+      "site": "layer_7",
+      "layer": 7,
+      "n_directions": 16,
+      "mean_delta_cf": 5.67578125,
+      "median_delta_cf": 4.375,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 0.875,
+      "bootstrap_95_ci": [
+        4.4296875,
+        7.00390625
+      ]
+    },
+    {
+      "site": "layer_8",
+      "layer": 8,
+      "n_directions": 16,
+      "mean_delta_cf": 4.09765625,
+      "median_delta_cf": 2.75,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 0.75,
+      "bootstrap_95_ci": [
+        2.93359375,
+        5.453222656249999
+      ]
+    },
+    {
+      "site": "layer_9",
+      "layer": 9,
+      "n_directions": 16,
+      "mean_delta_cf": 3.76953125,
+      "median_delta_cf": 2.875,
+      "fraction_delta_positive": 1.0,
+      "donor_prediction_rate": 0.5625,
+      "bootstrap_95_ci": [
+        2.78125,
+        4.90234375
+      ]
+    },
+    {
+      "site": "layer_10",
+      "layer": 10,
+      "n_directions": 16,
+      "mean_delta_cf": 1.13671875,
+      "median_delta_cf": 1.0,
+      "fraction_delta_positive": 0.6875,
+      "donor_prediction_rate": 0.1875,
+      "bootstrap_95_ci": [
+        0.2890625,
+        1.9571289062499986
+      ]
+    },
+    {
+      "site": "layer_11",
+      "layer": 11,
+      "n_directions": 16,
+      "mean_delta_cf": 1.32421875,
+      "median_delta_cf": 1.5,
+      "fraction_delta_positive": 0.6875,
+      "donor_prediction_rate": 0.1875,
+      "bootstrap_95_ci": [
+        0.4765625,
+        2.140625
+      ]
+    },
+    {
+      "site": "layer_12",
+      "layer": 12,
+      "n_directions": 16,
+      "mean_delta_cf": -0.21484375,
+      "median_delta_cf": -0.25,
+      "fraction_delta_positive": 0.3125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.4375,
+        -0.02734375
+      ]
+    },
+    {
+      "site": "layer_13",
+      "layer": 13,
+      "n_directions": 16,
+      "mean_delta_cf": -0.21484375,
+      "median_delta_cf": -0.25,
+      "fraction_delta_positive": 0.3125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.4140625,
+        -0.02734375
+      ]
+    },
+    {
+      "site": "layer_14",
+      "layer": 14,
+      "n_directions": 16,
+      "mean_delta_cf": -0.15625,
+      "median_delta_cf": -0.125,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.28125,
+        -0.046875
+      ]
+    },
+    {
+      "site": "layer_15",
+      "layer": 15,
+      "n_directions": 16,
+      "mean_delta_cf": -0.109375,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.3125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.265625,
+        0.03125
+      ]
+    },
+    {
+      "site": "layer_16",
+      "layer": 16,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0703125,
+        0.0078125
+      ]
+    },
+    {
+      "site": "layer_17",
+      "layer": 17,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0703125,
+        0.0078125
+      ]
+    },
+    {
+      "site": "layer_18",
+      "layer": 18,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0546875,
+        0.0234375
+      ]
+    },
+    {
+      "site": "layer_19",
+      "layer": 19,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0546875,
+        0.0234375
+      ]
+    },
+    {
+      "site": "layer_20",
+      "layer": 20,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0078125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0390625,
+        0.0234375
+      ]
+    },
+    {
+      "site": "layer_21",
+      "layer": 21,
+      "n_directions": 16,
+      "mean_delta_cf": -0.03125,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0625,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0625,
+        0.0
+      ]
+    },
+    {
+      "site": "layer_22",
+      "layer": 22,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.125,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.03125,
+        0.03125
+      ]
+    },
+    {
+      "site": "layer_23",
+      "layer": 23,
+      "n_directions": 16,
+      "mean_delta_cf": -0.0234375,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.046875,
+        0.0
+      ]
+    },
+    {
+      "site": "layer_24",
+      "layer": 24,
+      "n_directions": 16,
+      "mean_delta_cf": -0.015625,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        -0.0390625,
+        0.0
+      ]
+    },
+    {
+      "site": "layer_25",
+      "layer": 25,
+      "n_directions": 16,
+      "mean_delta_cf": 0.0,
+      "median_delta_cf": 0.0,
+      "fraction_delta_positive": 0.0,
+      "donor_prediction_rate": 0.0,
+      "bootstrap_95_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "interpretation": [
+    "Embedding-prefix transfer is a wiring/content-replacement positive control.",
+    "A strong early/mid-layer prefix effect with a null delimiter-only effect means assignment information is distributed across history tokens rather than compressed into the delimiter token.",
+    "A full-prefix patch is still whole-state transport, not selective binding evidence.",
+    "If even embedding-prefix transfer is null, stop and debug the intervention apparatus before any C patch."
+  ],
+  "note": "Development-only B-first localization. Do not run C until this B result is reviewed."
+}

@@ -1,0 +1,43 @@
+{
+  "protocol_version": "confirmatory_v1.0",
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "seed": 202608170218,
+  "n_worlds": 64,
+  "conditions": [
+    "B",
+    "C"
+  ],
+  "delimiter": "### END OF HISTORIES ###",
+  "response_interface": "Yes/No",
+  "frozen_layer": 5,
+  "carrier": "final-period token of each of the two history sentences per identity",
+  "primary_mask": "queried_sentence_ends",
+  "control_mask": "nonqueried_sentence_ends",
+  "secondary_mask": "all_sentence_ends",
+  "bootstrap_samples": 20000,
+  "bootstrap_unit": "counterfactual_pair",
+  "behavior_gate": {
+    "dual_accuracy_min": 0.8,
+    "mean_dual_correct_margin_must_be_positive": true
+  },
+  "mechanistic_success_rule": {
+    "mean_pair_selectivity_must_be_positive": true,
+    "bootstrap_95_ci_lower_must_be_positive": true,
+    "queried_history_mean_delta_cf_must_be_positive": true,
+    "max_absolute_self_patch_delta_required": 0.0
+  },
+  "sequential_order": [
+    "freeze",
+    "B_behavior",
+    "B_mechanism",
+    "C_behavior",
+    "C_mechanism"
+  ],
+  "no_peeking": true,
+  "notes": [
+    "Condition A excluded from core confirmatory test.",
+    "No confirmatory layer/carrier/mask/threshold search.",
+    "Any post-output code repair requires confirmatory_v2 with a new seed."
+  ]
+}

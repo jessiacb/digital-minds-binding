@@ -1,0 +1,75 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "model_revision": "299a8560bedf22ed1c72a8a11e7dce4a7f9f51f8",
+  "seed": 20260818,
+  "summaries": {
+    "Y0_direct_single": {
+      "n_rows": 32,
+      "accuracy": 0.875,
+      "mean_correct_margin": 1.6523437540163286,
+      "n_pairs": 16,
+      "pair_both_correct_rate": 0.75,
+      "pair_opposite_prediction_rate": 0.75,
+      "prediction_counts": {
+        "Yes": 12,
+        "No": 20
+      }
+    },
+    "Y1_twohop_single": {
+      "n_rows": 32,
+      "accuracy": 0.5625,
+      "mean_correct_margin": 0.5898437424912117,
+      "n_pairs": 16,
+      "pair_both_correct_rate": 0.125,
+      "pair_opposite_prediction_rate": 0.125,
+      "prediction_counts": {
+        "Yes": 2,
+        "No": 30
+      }
+    },
+    "Y2_direct_dual": {
+      "n_rows": 32,
+      "accuracy": 0.8125,
+      "mean_correct_margin": 1.8867187385912985,
+      "n_pairs": 16,
+      "pair_both_correct_rate": 0.625,
+      "pair_opposite_prediction_rate": 0.625,
+      "prediction_counts": {
+        "Yes": 10,
+        "No": 22
+      }
+    },
+    "Y3_twohop_dual": {
+      "n_rows": 32,
+      "accuracy": 0.5625,
+      "mean_correct_margin": 0.5351562378928065,
+      "n_pairs": 16,
+      "pair_both_correct_rate": 0.125,
+      "pair_opposite_prediction_rate": 0.125,
+      "prediction_counts": {
+        "Yes": 2,
+        "No": 30
+      }
+    },
+    "Y4_sixitem_dual": {
+      "n_rows": 20,
+      "accuracy": 0.45,
+      "mean_correct_margin": -0.006249989289790392,
+      "n_pairs": 10,
+      "pair_both_correct_rate": 0.2,
+      "pair_opposite_prediction_rate": 0.5,
+      "prediction_counts": {
+        "Yes": 7,
+        "No": 13
+      }
+    }
+  },
+  "decision_rules": [
+    "Y0 should be near ceiling; otherwise stop at basic interface/capability.",
+    "If Y0/Y1 are strong but Y2 is weak, dual-identity binding/selection is the bottleneck.",
+    "If Y2 is strong but Y3 is weak, combining binding with transitive inference is the bottleneck.",
+    "If Y3 is strong but Y4 is weak, the six-item variable-hop construction is over-complex.",
+    "Do not run B/C or activation work until a positive-control form is selected from this ladder."
+  ],
+  "note": "Development-only Yes/No positive-control ladder. No B/C or activation results."
+}

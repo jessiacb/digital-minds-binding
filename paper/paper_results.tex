@@ -1,0 +1,25 @@
+\section{Results}
+
+\paragraph{Behavioral ownership tracking replicated on fresh worlds.}
+On 64 fresh confirmatory worlds, dual-identity accuracy was 93.75\% in the stated-preference condition (B) and 92.19\% in the behaviorally revealed-choice condition (C); single-identity accuracy was 100\% in both conditions. Both conditions passed the preregistered behavioral gate.
+
+\paragraph{The frozen identity-selective carrier replicated for stated preferences.}
+Using the frozen layer-5 sentence-final contextual carrier, mean pair-level queried-minus-nonqueried selectivity in B was $S=0.757$, with a pair-cluster bootstrap 95\% CI [0.567, 0.946]. Queried-history patches shifted the donor-signed margin by 0.547 logits on average, compared with -0.210 for nonqueried-history patches.
+
+\paragraph{The same carrier transferred without retuning to revealed choices.}
+After B behavior, B mechanism, and C behavior all passed their frozen gates, the unchanged intervention was applied to C exactly once. Mean pair-level selectivity was $S=1.145$, 95\% CI [1.020, 1.268], with all 64 pair-level effects positive. Queried-history patches shifted the donor-signed margin by 0.575 logits, nonqueried-history patches by -0.569, and all-history patches by 0.013. Self-patch change was exactly zero.
+
+Together, these results support transfer of an identity-selective causal encoding signature from explicitly stated binary preferences to stable binary choices inferred from behavior.
+
+\begin{table}[t]
+\centering
+\caption{Confirmatory behavioral and mechanistic results.}
+\begin{tabular}{lrrrr}
+\hline
+Condition & Dual acc. & Selectivity $S$ & 95\% CI & Positive pairs \\
+\hline
+B: stated & 93.75\% & 0.757 & [0.567, 0.946] & 52/64 \\
+C: revealed & 92.19\% & 1.145 & [1.020, 1.268] & 64/64 \\
+\hline
+\end{tabular}
+\end{table}

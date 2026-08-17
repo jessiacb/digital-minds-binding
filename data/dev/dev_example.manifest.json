@@ -1,0 +1,12 @@
+{
+  "purpose": "development only; not confirmatory evidence",
+  "seed": 20260816,
+  "n_worlds": 10,
+  "n_rows": 60,
+  "rows_by_condition": {
+    "A": 20,
+    "B": 20,
+    "C": 20
+  },
+  "sha256": "3c6e3e11ee8ee94ed798af1cd3cfc3f8b8e952ee4149ff001e8904251e1ab77e"
+}
